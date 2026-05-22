@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Uploads (local fallback)
+public/uploads/profile/*
+public/uploads/resources/*
+public/uploads/gallery/*
+!public/uploads/profile/default-avatar.png
+
+# Test coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
